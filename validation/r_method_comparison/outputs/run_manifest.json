@@ -1,0 +1,21 @@
+{
+  "analysis": "Post-release Granwald R method comparison; Supplementary Table S6",
+  "software_release_used": "BRIDGE-D v1.0.0",
+  "release_tag_commit": "08e3f9de9a71e680652aaa9bd57052d4d6e50e79",
+  "date": "2026-12-09",
+  "n": 524,
+  "items": 49,
+  "seed": 20261127,
+  "R": "R version 4.3.3 (2024-02-29 ucrt)",
+  "package_versions": {
+    "EGAnet": "2.2.0",
+    "psych": "2.6.9",
+    "jsonlite": "2.0.0"
+  },
+  "source_csv_sha256": "f31cbd0a9949b2867e7294721e57f9502290cfee9445d8e73ddc15236e6949e1",
+  "item_summary_sha256": "3b08bc5ccdfe9ff19217d60b474ac3d2dbf96711f1c5b10b2e79872970f259a8",
+  "historical_pc12_max_absolute_difference": 8.326672684688674e-17,
+  "matrix_export_vs_historical_max_absolute_difference": 9.71445146547012e-17,
+  "raw_participant_data_included": false,
+  "archive_scope": "This directory is a post-release supplement on main. The v1.0.0 tag/release and existing Zenodo archive are unchanged."
+}

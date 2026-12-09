@@ -1,0 +1,6 @@
+inputs/
+.rlib/
+__pycache__/
+outputs/*
+!outputs/item_assignments_comparison.csv
+!outputs/run_manifest.json
